@@ -86,6 +86,10 @@ All of the code is private. These numbers come from the GitHub API (read-only) o
 
 Taken from GitHub while signed in. Customer names and prices are masked (▇▇▇).
 
+**Contributions of the product account in the last year (development from June; the later months include the automated daily log commits)**
+
+![Contributions of the product account](images/contributions-2026.png)
+
 **71 merged pull requests in the main app**
 
 ![71 merged pull requests in the main app](images/pull-requests.png)
